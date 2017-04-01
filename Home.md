@@ -7,7 +7,7 @@ Task for Apr 1 - Apr 5 :
  - Understand ns-3 structure.
  - Understand how the ML Reinforcement Algo. works.
 
-Further Tasks:
+Further Tasks :
  - Coding the AQM generator algo.
  - Checking for the correctness.
  
