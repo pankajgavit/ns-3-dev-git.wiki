@@ -1,4 +1,4 @@
-Welcome to the ns-3-dev-git wiki!
+Welcome to Kemy Wiki!
 
 Tasks Completed :
  - Understand Kemy AQM Generation.
@@ -9,5 +9,6 @@ Task for Apr 1 - Apr 5 :
 
 Further Tasks:
  - Coding the AQM generator algo.
- - Checking for the correctness.
+ - Verifying for the correctness of the code.
+ - Testing the AQM.
  
